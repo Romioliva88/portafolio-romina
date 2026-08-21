@@ -1,0 +1,1693 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    background:
+        radial-gradient(circle at 20% 30%, #10233a 0%, transparent 35%),
+        #081426;
+
+    color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* =========================
+   MENÚ
+========================= */
+
+.navbar-portfolio {
+    min-height: 72px;
+    background-color: rgba(5, 14, 29, 0.95);
+    border-bottom: 1px solid #24334a;
+}
+
+.navbar-nav {
+    gap: 28px;
+}
+
+.navbar-portfolio .nav-link {
+    position: relative;
+
+    color: #cbd5e1;
+
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: 24px 5px 20px;
+}
+
+.navbar-portfolio .nav-link:hover {
+    color: #67e8f9;
+}
+
+.navbar-portfolio .nav-link.active {
+    color: #67e8f9;
+}
+
+.navbar-portfolio .nav-link.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 5px;
+    right: 5px;
+    bottom: 12px;
+
+    height: 2px;
+
+    background-color: #22d3ee;
+}
+
+
+/* =========================
+   CARRUSEL
+========================= */
+
+.hero-carousel {
+    padding-top: 28px;
+}
+
+#carouselPortafolio {
+    width: 74%;
+    max-width: 850px;
+
+    margin: 0 auto;
+}
+
+#carouselPortafolio .carousel-inner {
+    height: 140px;
+
+    border: 1px solid #385273;
+    border-radius: 15px;
+
+    overflow: hidden;
+}
+
+#carouselPortafolio .carousel-item {
+    height: 140px;
+}
+
+#carouselPortafolio img {
+    width: 100%;
+    height: 140px;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================
+   PUNTITOS CARRUSEL
+========================= */
+
+.carousel-indicators {
+    position: relative;
+
+    margin-top: 14px;
+    margin-bottom: 0;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 9px;
+    height: 9px;
+
+    border: 0;
+    border-radius: 50%;
+
+    margin: 0 5px;
+
+    background-color: #64748b;
+}
+
+.carousel-indicators .active {
+    background-color: #22d3ee;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    padding: 25px 0 30px;
+}
+
+.hero .container {
+    width: 92%;
+    max-width: 1050px;
+}
+
+
+/* =========================
+   PRESENTACIÓN + TERMINAL
+   SIEMPRE AL LADO
+========================= */
+
+.hero-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.45fr)
+        minmax(290px, 0.75fr);
+
+    align-items: center;
+
+    gap: 45px;
+}
+
+
+/* =========================
+   TEXTO IZQUIERDA
+========================= */
+
+.hero-info {
+    min-width: 0;
+}
+
+.hero-tag {
+    color: #22d3ee;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    color: #f8fafc;
+
+    font-size: 46px;
+    font-weight: 600;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+.hero-description {
+    max-width: 570px;
+
+    color: #cbd5e1;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-bottom: 18px;
+}
+
+.hero-stack {
+    color: #f8fafc;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    word-spacing: 5px;
+}
+
+
+/* =========================
+   CONTENEDOR TERMINAL
+========================= */
+
+.hero-terminal {
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-end;
+}
+
+
+/* =========================
+   TERMINAL
+========================= */
+
+.terminal {
+    width: 100%;
+    max-width: 310px;
+
+    background-color: #09182b;
+
+    border: 1px solid #385273;
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+
+    font-family: 'JetBrains Mono', monospace;
+}
+
+
+/* =========================
+   BARRA TERMINAL
+========================= */
+
+.terminal-bar {
+    position: relative;
+
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+
+    background-color: #14243c;
+
+    border-bottom: 1px solid #31445f;
+
+    padding: 0 13px;
+}
+
+.terminal-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.terminal-dots span {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+}
+
+.terminal-dots span:nth-child(1) {
+    background-color: #ff5f57;
+}
+
+.terminal-dots span:nth-child(2) {
+    background-color: #febc2e;
+}
+
+.terminal-dots span:nth-child(3) {
+    background-color: #28c840;
+}
+
+.terminal-title {
+    position: absolute;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    margin: 0;
+
+    color: #cbd5e1;
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   INTERIOR TERMINAL
+========================= */
+
+.terminal-body {
+    min-height: 155px;
+
+    padding: 15px 17px;
+
+    color: #f8fafc;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 10.5px;
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+.terminal-body p {
+    margin-bottom: 7px;
+}
+
+.prompt {
+    color: #22d3ee;
+}
+
+
+/* =========================
+   CURSOR
+========================= */
+
+.cursor {
+    display: inline-block;
+
+    width: 7px;
+    height: 14px;
+
+    background-color: #67e8f9;
+
+    vertical-align: middle;
+
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    51%,
+    100% {
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/*
+   Solo en pantallas realmente
+   pequeñas ponemos la terminal
+   debajo.
+*/
+
+@media (max-width: 700px) {
+
+    .navbar-nav {
+        gap: 4px;
+    }
+
+    .navbar-portfolio .nav-link {
+        padding: 7px 0;
+    }
+
+    #carouselPortafolio {
+        width: 94%;
+    }
+
+    #carouselPortafolio .carousel-inner,
+    #carouselPortafolio .carousel-item,
+    #carouselPortafolio img {
+        height: 110px;
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .hero-terminal {
+        justify-content: flex-start;
+    }
+
+    .terminal {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   PÁGINA PROYECTOS
+========================= */
+
+.projects-section {
+    padding: 55px 0 70px;
+}
+
+.projects-section .container {
+    max-width: 1050px;
+}
+
+.page-title {
+    color: #f8fafc;
+    font-size: 46px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.page-description {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 650px;
+}
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+.project-card {
+    position: relative;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 35, 60, 0.95),
+            rgba(7, 20, 38, 0.95)
+        );
+
+    border: 1px solid #31445f;
+    border-radius: 16px;
+
+    padding: 25px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Línea de color superior */
+
+.project-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    border-radius: 16px 16px 0 0;
+}
+
+
+/* =========================
+   TARJETA 1 - VIOLETA
+========================= */
+
+.col-md-6:nth-child(1) .project-card {
+    border-color: rgba(168, 85, 247, 0.45);
+}
+
+.col-md-6:nth-child(1) .project-card::before {
+    background: linear-gradient(
+        90deg,
+        #8b5cf6,
+        #d946ef
+    );
+}
+
+.col-md-6:nth-child(1) .project-path {
+    color: #d8b4fe;
+}
+
+.col-md-6:nth-child(1) .project-card:hover {
+    border-color: #a855f7;
+
+    box-shadow:
+        0 15px 40px rgba(168, 85, 247, 0.18);
+}
+
+
+/* =========================
+   TARJETA 2 - CELESTE
+========================= */
+
+.col-md-6:nth-child(2) .project-card {
+    border-color: rgba(34, 211, 238, 0.45);
+}
+
+.col-md-6:nth-child(2) .project-card::before {
+    background: linear-gradient(
+        90deg,
+        #06b6d4,
+        #38bdf8
+    );
+}
+
+.col-md-6:nth-child(2) .project-path {
+    color: #67e8f9;
+}
+
+.col-md-6:nth-child(2) .project-card:hover {
+    border-color: #22d3ee;
+
+    box-shadow:
+        0 15px 40px rgba(34, 211, 238, 0.18);
+}
+
+
+/* =========================
+   TARJETA 3 - NARANJA
+========================= */
+
+.col-md-6:nth-child(3) .project-card {
+    border-color: rgba(251, 146, 60, 0.45);
+}
+
+.col-md-6:nth-child(3) .project-card::before {
+    background: linear-gradient(
+        90deg,
+        #f97316,
+        #facc15
+    );
+}
+
+.col-md-6:nth-child(3) .project-path {
+    color: #fdba74;
+}
+
+.col-md-6:nth-child(3) .project-card:hover {
+    border-color: #fb923c;
+
+    box-shadow:
+        0 15px 40px rgba(249, 115, 22, 0.18);
+}
+
+
+/* =========================
+   EFECTO AL PASAR EL MOUSE
+========================= */
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+
+/* =========================
+   TÍTULOS
+========================= */
+
+.project-card h2 {
+    color: #ffffff;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   DESCRIPCIÓN
+========================= */
+
+.project-card > p:not(.project-path) {
+    color: #cbd5e1;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================
+   RUTA
+========================= */
+
+.project-path {
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 12px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   ETIQUETAS
+========================= */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    border-radius: 20px;
+
+    padding: 5px 10px;
+
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+
+    border: 1px solid transparent;
+}
+
+
+/* Tags proyecto 1 */
+
+.col-md-6:nth-child(1) .project-tags span {
+    color: #e9d5ff;
+
+    background-color: rgba(168, 85, 247, 0.12);
+
+    border-color: rgba(168, 85, 247, 0.35);
+}
+
+
+/* Tags proyecto 2 */
+
+.col-md-6:nth-child(2) .project-tags span {
+    color: #a5f3fc;
+
+    background-color: rgba(6, 182, 212, 0.12);
+
+    border-color: rgba(34, 211, 238, 0.35);
+}
+
+
+/* Tags proyecto 3 */
+
+.col-md-6:nth-child(3) .project-tags span {
+    color: #fed7aa;
+
+    background-color: rgba(249, 115, 22, 0.12);
+
+    border-color: rgba(251, 146, 60, 0.35);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .projects-section {
+        padding: 35px 0 50px;
+    }
+
+    .page-title {
+        font-size: 36px;
+    }
+
+    .page-description {
+        font-size: 16px;
+    }
+}
+/* TARJETAS */
+
+.project-card {
+    height: 100%;
+
+    background-color: #09182b;
+
+    border: 1px solid #31445f;
+    border-radius: 14px;
+
+    padding: 25px;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #22d3ee;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+
+/* RUTA DEL PROYECTO */
+
+.project-path {
+    color: #22d3ee;
+
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TÍTULO */
+
+.project-card h2 {
+    color: #f8fafc;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCIÓN */
+
+.project-card > p:not(.project-path) {
+    color: #94a3b8;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 22px;
+}
+
+
+/* ETIQUETAS */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    background-color: #10233a;
+
+    color: #67e8f9;
+
+    border: 1px solid #27435f;
+    border-radius: 6px;
+
+    padding: 5px 9px;
+
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .projects-section {
+        padding: 35px 0 50px;
+    }
+
+    .page-title {
+        font-size: 36px;
+    }
+
+    .page-description {
+        font-size: 16px;
+    }
+}
+/* ==================================================
+   PÁGINA HABILIDADES
+================================================== */
+
+.skills-section {
+    padding: 50px 0 70px;
+}
+
+.skills-section .container {
+    max-width: 1050px;
+}
+
+
+/* CUADRÍCULA */
+
+.skills-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+
+    margin-top: 38px;
+}
+
+
+/* TARJETA BASE */
+
+.skill-card {
+    position: relative;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 20px;
+
+    min-height: 175px;
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 35, 60, 0.95),
+            rgba(7, 20, 38, 0.98)
+        );
+
+    border: 1px solid #31445f;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* EFECTO */
+
+.skill-card:hover {
+    transform: translateY(-6px);
+}
+
+
+/* LÍNEA DE COLOR */
+
+.skill-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 5px;
+    height: 100%;
+}
+
+
+/* ICONO */
+
+.skill-icon {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* TEXTO */
+
+.skill-content h2 {
+    color: #ffffff;
+
+    font-size: 20px;
+    font-weight: 600;
+
+    margin-bottom: 9px;
+}
+
+.skill-content p {
+    color: #cbd5e1;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 15px;
+}
+
+
+/* NIVEL */
+
+.skill-level span {
+    display: inline-block;
+
+    padding: 4px 10px;
+
+    border-radius: 20px;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 10px;
+}
+
+
+/* ==================================================
+   HTML - NARANJA
+================================================== */
+
+.skill-html {
+    border-color: rgba(249, 115, 22, 0.45);
+}
+
+.skill-html::before {
+    background: #f97316;
+}
+
+.skill-html .skill-icon {
+    color: #fed7aa;
+    background: rgba(249, 115, 22, 0.15);
+}
+
+.skill-html .skill-level span {
+    color: #fed7aa;
+    background: rgba(249, 115, 22, 0.15);
+}
+
+.skill-html:hover {
+    border-color: #f97316;
+
+    box-shadow:
+        0 15px 40px rgba(249, 115, 22, 0.15);
+}
+
+
+/* ==================================================
+   CSS - AZUL
+================================================== */
+
+.skill-css {
+    border-color: rgba(59, 130, 246, 0.45);
+}
+
+.skill-css::before {
+    background: #3b82f6;
+}
+
+.skill-css .skill-icon {
+    color: #bfdbfe;
+    background: rgba(59, 130, 246, 0.15);
+}
+
+.skill-css .skill-level span {
+    color: #bfdbfe;
+    background: rgba(59, 130, 246, 0.15);
+}
+
+.skill-css:hover {
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 15px 40px rgba(59, 130, 246, 0.15);
+}
+
+
+/* ==================================================
+   JAVASCRIPT - AMARILLO
+================================================== */
+
+.skill-js {
+    border-color: rgba(250, 204, 21, 0.45);
+}
+
+.skill-js::before {
+    background: #facc15;
+}
+
+.skill-js .skill-icon {
+    color: #fef08a;
+    background: rgba(250, 204, 21, 0.14);
+}
+
+.skill-js .skill-level span {
+    color: #fef08a;
+    background: rgba(250, 204, 21, 0.14);
+}
+
+.skill-js:hover {
+    border-color: #facc15;
+
+    box-shadow:
+        0 15px 40px rgba(250, 204, 21, 0.14);
+}
+
+
+/* ==================================================
+   BOOTSTRAP - VIOLETA
+================================================== */
+
+.skill-bootstrap {
+    border-color: rgba(168, 85, 247, 0.45);
+}
+
+.skill-bootstrap::before {
+    background: #a855f7;
+}
+
+.skill-bootstrap .skill-icon {
+    color: #e9d5ff;
+    background: rgba(168, 85, 247, 0.15);
+}
+
+.skill-bootstrap .skill-level span {
+    color: #e9d5ff;
+    background: rgba(168, 85, 247, 0.15);
+}
+
+.skill-bootstrap:hover {
+    border-color: #a855f7;
+
+    box-shadow:
+        0 15px 40px rgba(168, 85, 247, 0.15);
+}
+
+
+/* ==================================================
+   FLUTTER - CELESTE
+================================================== */
+
+.skill-flutter {
+    border-color: rgba(34, 211, 238, 0.45);
+}
+
+.skill-flutter::before {
+    background: #22d3ee;
+}
+
+.skill-flutter .skill-icon {
+    color: #a5f3fc;
+    background: rgba(34, 211, 238, 0.15);
+}
+
+.skill-flutter .skill-level span {
+    color: #a5f3fc;
+    background: rgba(34, 211, 238, 0.15);
+}
+
+.skill-flutter:hover {
+    border-color: #22d3ee;
+
+    box-shadow:
+        0 15px 40px rgba(34, 211, 238, 0.15);
+}
+
+
+/* ==================================================
+   FIREBASE - NARANJA / AMARILLO
+================================================== */
+
+.skill-firebase {
+    border-color: rgba(251, 146, 60, 0.45);
+}
+
+.skill-firebase::before {
+    background:
+        linear-gradient(
+            #facc15,
+            #f97316
+        );
+}
+
+.skill-firebase .skill-icon {
+    background:
+        rgba(251, 146, 60, 0.15);
+}
+
+.skill-firebase .skill-level span {
+    color: #fde68a;
+    background: rgba(251, 146, 60, 0.15);
+}
+
+.skill-firebase:hover {
+    border-color: #fb923c;
+
+    box-shadow:
+        0 15px 40px rgba(251, 146, 60, 0.15);
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 768px) {
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-section {
+        padding: 35px 0 50px;
+    }
+
+    .skill-card {
+        min-height: auto;
+    }
+}
+/* ==================================================
+   PÁGINA EXPERIENCIA
+================================================== */
+
+.experience-section {
+    padding: 50px 0 70px;
+}
+
+.experience-section .container {
+    max-width: 950px;
+}
+
+
+/* =========================
+   LÍNEA DE TIEMPO
+========================= */
+
+.experience-timeline {
+    position: relative;
+    margin-top: 45px;
+    padding-left: 45px;
+}
+
+.experience-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    left: 13px;
+    top: 10px;
+    bottom: 10px;
+
+    width: 2px;
+
+    background:
+        linear-gradient(
+            #a855f7,
+            #22d3ee,
+            #f97316,
+            #22c55e
+        );
+}
+
+
+/* =========================
+   ITEM
+========================= */
+
+.experience-item {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.experience-dot {
+    position: absolute;
+
+    left: -41px;
+    top: 25px;
+
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    background-color: #081426;
+
+    border: 4px solid #22d3ee;
+
+    box-shadow:
+        0 0 18px rgba(34, 211, 238, 0.45);
+}
+
+
+/* =========================
+   TARJETA
+========================= */
+
+.experience-card {
+    position: relative;
+
+    padding: 25px 28px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 35, 60, 0.96),
+            rgba(7, 20, 38, 0.98)
+        );
+
+    border: 1px solid #31445f;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.experience-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 5px;
+    height: 100%;
+}
+
+.experience-card:hover {
+    transform: translateX(6px);
+}
+
+
+/* =========================
+   TEXTO
+========================= */
+
+.experience-date {
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+}
+
+.experience-card h2 {
+    color: #ffffff;
+
+    font-size: 21px;
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+.experience-card > p:not(.experience-date) {
+    color: #cbd5e1;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   TAGS
+========================= */
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+.experience-tags span {
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+}
+
+
+/* =========================
+   VIOLETA
+========================= */
+
+.experience-purple .experience-dot {
+    border-color: #a855f7;
+}
+
+.experience-purple .experience-card {
+    border-color: rgba(168, 85, 247, 0.4);
+}
+
+.experience-purple .experience-card::before {
+    background-color: #a855f7;
+}
+
+.experience-purple .experience-date {
+    color: #d8b4fe;
+}
+
+.experience-purple .experience-tags span {
+    color: #e9d5ff;
+    background: rgba(168, 85, 247, 0.14);
+}
+
+.experience-purple .experience-card:hover {
+    box-shadow:
+        0 15px 40px rgba(168, 85, 247, 0.15);
+}
+
+
+/* =========================
+   AZUL
+========================= */
+
+.experience-blue .experience-dot {
+    border-color: #22d3ee;
+}
+
+.experience-blue .experience-card {
+    border-color: rgba(34, 211, 238, 0.4);
+}
+
+.experience-blue .experience-card::before {
+    background-color: #22d3ee;
+}
+
+.experience-blue .experience-date {
+    color: #67e8f9;
+}
+
+.experience-blue .experience-tags span {
+    color: #a5f3fc;
+    background: rgba(34, 211, 238, 0.14);
+}
+
+.experience-blue .experience-card:hover {
+    box-shadow:
+        0 15px 40px rgba(34, 211, 238, 0.15);
+}
+
+
+/* =========================
+   NARANJA
+========================= */
+
+.experience-orange .experience-dot {
+    border-color: #f97316;
+}
+
+.experience-orange .experience-card {
+    border-color: rgba(249, 115, 22, 0.4);
+}
+
+.experience-orange .experience-card::before {
+    background-color: #f97316;
+}
+
+.experience-orange .experience-date {
+    color: #fdba74;
+}
+
+.experience-orange .experience-tags span {
+    color: #fed7aa;
+    background: rgba(249, 115, 22, 0.14);
+}
+
+.experience-orange .experience-card:hover {
+    box-shadow:
+        0 15px 40px rgba(249, 115, 22, 0.15);
+}
+
+
+/* =========================
+   VERDE
+========================= */
+
+.experience-green .experience-dot {
+    border-color: #22c55e;
+}
+
+.experience-green .experience-card {
+    border-color: rgba(34, 197, 94, 0.4);
+}
+
+.experience-green .experience-card::before {
+    background-color: #22c55e;
+}
+
+.experience-green .experience-date {
+    color: #86efac;
+}
+
+.experience-green .experience-tags span {
+    color: #bbf7d0;
+    background: rgba(34, 197, 94, 0.14);
+}
+
+.experience-green .experience-card:hover {
+    box-shadow:
+        0 15px 40px rgba(34, 197, 94, 0.15);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .experience-section {
+        padding: 35px 0 50px;
+    }
+
+    .experience-timeline {
+        padding-left: 35px;
+    }
+
+    .experience-timeline::before {
+        left: 8px;
+    }
+
+    .experience-dot {
+        left: -35px;
+        width: 16px;
+        height: 16px;
+    }
+
+    .experience-card {
+        padding: 22px;
+    }
+}
+/* ==================================================
+   PÁGINA CONTACTO
+================================================== */
+
+.contact-section {
+    padding: 50px 0 70px;
+}
+
+.contact-section .container {
+    max-width: 1000px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.4fr;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+
+/* =========================
+   TARJETAS DE INFORMACIÓN
+========================= */
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact-card {
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 35, 60, 0.96),
+            rgba(7, 20, 38, 0.98)
+        );
+
+    border-radius: 14px;
+    border: 1px solid #31445f;
+}
+
+.contact-label {
+    display: block;
+
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+
+    margin-bottom: 7px;
+}
+
+.contact-card p {
+    margin: 0;
+
+    color: #f8fafc;
+
+    font-size: 14px;
+}
+
+
+/* COLORES */
+
+.contact-purple {
+    border-left: 4px solid #a855f7;
+}
+
+.contact-purple .contact-label {
+    color: #d8b4fe;
+}
+
+.contact-blue {
+    border-left: 4px solid #22d3ee;
+}
+
+.contact-blue .contact-label {
+    color: #67e8f9;
+}
+
+.contact-green {
+    border-left: 4px solid #22c55e;
+}
+
+.contact-green .contact-label {
+    color: #86efac;
+}
+
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.contact-form-card {
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 35, 60, 0.96),
+            rgba(7, 20, 38, 0.98)
+        );
+
+    border: 1px solid #31445f;
+    border-radius: 16px;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.22);
+}
+
+.form-label {
+    color: #cbd5e1;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 12px;
+}
+
+.form-control {
+    background-color: #081426;
+
+    color: #ffffff;
+
+    border: 1px solid #385273;
+
+    border-radius: 10px;
+
+    padding: 12px 14px;
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+.form-control:focus {
+    background-color: #081426;
+
+    color: #ffffff;
+
+    border-color: #22d3ee;
+
+    box-shadow:
+        0 0 0 3px rgba(34, 211, 238, 0.12);
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.btn-contact {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 0;
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #06b6d4,
+            #8b5cf6
+        );
+
+    color: #ffffff;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.btn-contact:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 28px rgba(34, 211, 238, 0.2);
+}
+
+
+/* =========================
+   MENSAJE
+========================= */
+
+.form-message {
+    min-height: 24px;
+
+    margin-top: 15px;
+    margin-bottom: 0;
+
+    color: #86efac;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        padding: 35px 0 50px;
+    }
+
+    .contact-form-card {
+        padding: 22px;
+    }
+}
